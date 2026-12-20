@@ -19,4 +19,4 @@
     
 ## 📫 Contato
 📧 Email: [marcoantoniogl99@hotmail.com](mailto:marco.antoniogl99@hotmail.com)  
-    💼 LinkedIn: [linkedin.com/in/marco-antonio](https://www.linkedin.com/in/marco-antonio-gomes-de-lima-043b91195/)
+    💼 LinkedIn: [linkedin.com/in/marco-antonio](https://www.linkedin.com/in/marco-antonio-043b91195/)
