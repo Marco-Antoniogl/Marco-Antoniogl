@@ -7,7 +7,7 @@
 
 ## 🚀 Sobre mim
 
-    Atualmente exercendo a função de <<<>>>, estudando C# com ASP.NET, Entity Framework e SQL Server.
+    Atualmente exercendo a função de Analista de Sistemas, estudando C# com ASP.NET, Entity Framework e SQL Server.
 
 
 ## 🛠️ Tecnologias e Ferramentas 
