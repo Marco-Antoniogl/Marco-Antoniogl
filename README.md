@@ -1,9 +1,3 @@
-
-# Título do Projeto
-
-Uma breve descrição sobre o que esse projeto faz e para quem ele é
-
-
 ## 👋 Olá! Eu sou o Marco Antonio
 
     🎓 Formado em Analise e Desenvolvimento de Sistemas e Administração.
